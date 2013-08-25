@@ -13,7 +13,7 @@ Another way is to add convenient methods/API that allow filling and reuse pre-ex
 
 ###For now, the additional features are:
 
-1. Custom HashingStrategy for HashMaps/HashSets, to override the usual equals()/hashCode(). 
+1. Custom HashingStrategy for Object HashMaps/HashSets keys, to override the usual equals()/hashCode(). 
 
 2. Faster clear(), resize() and such, using a memcpy-like technique offering 2x speed gain in clear()-like operations
 especially noticable for big container sizes. 

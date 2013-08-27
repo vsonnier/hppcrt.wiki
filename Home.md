@@ -9,7 +9,7 @@ IMPORTANT: Developers - read INSTALL file for proper Eclipse setup!
 This fork intend to follow the original HPPC as close as possible while 
 adding, tweaking, and even modifiying some features, for the goal of improving HPPC realtime behaviour. 
 Most of the internal modifications intend to reach zero temporaries Objects creation at runtime.
-Another way is to add convenient methods/API that allow filling and reuse pre-existing Objects. 
+Another way is to add convenient methods/API that allow filling and reuse of pre-existing Objects. 
 
 ###For now, the additional features are:
 

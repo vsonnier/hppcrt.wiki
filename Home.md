@@ -9,7 +9,7 @@ IMPORTANT: Developers - read INSTALL file for proper Eclipse setup!
 This fork intend to follow the original HPPC as close as possible while 
 adding, tweaking, and even modifiying some features, for the goal of improving HPPC realtime behaviour. 
 Most of the internal modifications intend to reach zero temporaries Objects creation at runtime.
-Another way is to add convenient methods/API that allow filling and reuse of pre-existing Objects. 
+Another way is to add convenient methods/API that allow filling and reuse pre-existing Objects. 
 
 ###For now, the additional features are:
 
@@ -22,8 +22,10 @@ especially noticable for big container sizes.
 dynamically at runtime. 
 That means in particular using the enhanced for loop without any dynamic allocation underneath.
 
-4. Some API tweaks:
-toArray(existing array) for every container, good for array reuse.
+4. API additions:
+   1.  toArray(existing array) for every container, good for array reuse in RealTime environnement
+   2.  In hppc.sorting, primitive and Generics in place array sorts, similar to java.util.Arrays using Comparable and Comparator versions
+   3.  ArrayList has now sorting methods too.
 
 5. Tweaked internal implementation to remove dynamic allocation of temporary Objects
 

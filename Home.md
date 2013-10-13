@@ -24,7 +24,7 @@ especially noticable for big container sizes.
 4. API additions:
    1.  toArray(existing array) for every container, good for array reuse in RealTime environnement
    2.  In hppc.sorting, primitive and Generics in place array sorts, similar to java.util.Arrays with Comparable and Comparator versions
-   3.  sort methods for ArrayLists
+   3.  sort methods for lists
    4.  sort methods for ArrayDeques
    5.  Custom HashingStrategy for Object HashMaps/HashSets, to override the usual equals()/hashCode().
    6.  Priority queues, and Indexed priority queues

@@ -40,7 +40,6 @@ especially noticable for big container sizes.
 and some small other performance and API tweaks....
 
 All these new features are Unit tested, so should work reasonably well.
-Pre-built binaries, (including both Java 1.5 and Java 1.6 ones) sources and Javadoc are provided in the 'hppc/binaries' for convenience.
 
 Stable version is published on Maven:
 ````
@@ -51,4 +50,7 @@ Stable version is published on Maven:
 </dependency>
 ````
 Current developpement version is in '0.7x-RT' branch.
+Pre-built binaries, (including both Java 1.5 and Java 1.6 ones) sources and Javadoc are provided in the 'hppc/binaries' 
+for convenience when more recent than Maven artifacts.
+
 

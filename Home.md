@@ -29,7 +29,7 @@ especially noticable for big container sizes.
 
 7.  Custom hashing strategies to override the usual equals()/hashCode() in Hash containers, in specific CustomHash classes
 
-8.  Heaps : Priority queues, and Indexed priority queues
+8.  Heaps : Priority queues, and Indexed (a.k.a indirect) priority queues
 
 9.  Double linked-lists, supporting all operations common to lists and dequeues, with rich bi-derectional iterating methods.
 
@@ -49,8 +49,6 @@ Stable version is published on Maven:
     <version>0.6.5</version>
 </dependency>
 ````
-Current developpement version is in '0.7x-RT' branch.
-Pre-built binaries, (including both Java 1.5 and Java 1.6 ones) sources and Javadoc are provided in the 'hppc/binaries' 
-for convenience when more recent than Maven artifacts.
+
 
 

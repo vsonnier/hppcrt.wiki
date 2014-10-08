@@ -23,9 +23,9 @@ especially noticable for big container sizes.
 
 4.  toArray(existing array) for every container, good for array reuse in RealTime environnement
 
-5.  In hppc.sorting, primitive and Objects in-place array sorts, similar to java.util.Arrays with Comparable and Comparator versions
+5.  Primitive and Objects in-place array sorts, similar to java.util.Arrays with Comparable and Comparator versions.
 
-6.  sort methods for ArrayLists, LinkedLists, ArrayDeques, Stacks
+6.  Optimized in-place sort methods for ArrayLists, LinkedLists, ArrayDeques, Stacks.
 
 7.  Custom hashing strategies to override the usual equals()/hashCode() in Hash containers, in specific CustomHash classes
 
@@ -46,9 +46,6 @@ Stable version is published on Maven:
 <dependency>
     <groupId>com.github.vsonnier</groupId>
     <artifactId>hppcrt</artifactId>
-    <version>0.6.5</version>
+    <version>0.6.6</version>
 </dependency>
 ````
-
-
-

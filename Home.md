@@ -11,7 +11,7 @@ adding, tweaking, and even modifiying some features, for the goal of improving H
 Most of the internal modifications intend to reach zero temporaries Objects creation at runtime.
 A way is also to add convenient methods/API that allow filling and reuse of pre-existing Objects. 
 
-###Unordered List of changes:
+###List of changes:
 * Tweaked internal implementation to remove dynamic allocation of temporary Objects
 
 * Pooled Iterators: ability to use iterators the usual way, without creating Iterator instances

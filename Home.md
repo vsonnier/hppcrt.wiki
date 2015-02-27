@@ -53,9 +53,6 @@ Stable version is published on Maven:
 <dependency>
     <groupId>com.github.vsonnier</groupId>
     <artifactId>hppcrt</artifactId>
-    <version>0.6.7</version>
+    <version>0.6.8</version>
 </dependency>
 ````
-
-
-

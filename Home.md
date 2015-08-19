@@ -31,7 +31,7 @@ That means in particular using the enhanced for loop without any dynamic allocat
 
 * Heaps : Priority queues, and Indexed (a.k.a indirect) priority queues.
 
-* Double linked-lists, supporting all operations common to lists and dequeues, with rich bi-derectional iterating methods.
+* Double linked-lists, supporting all operations common to lists and dequeues, with rich bi-directional iterating methods.
 
 * Custom default values for methods returning default values in some circumstances. (see Javadoc)
 

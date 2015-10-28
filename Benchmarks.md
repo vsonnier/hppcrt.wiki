@@ -10,6 +10,5 @@ Indeed Robin-hood hashing was used for Objects in HPPC-RT because on the particu
 On the other end, ````put()```` operations are _slower_ than the other implementations. It is all a matter of tradeoffs ! 
       
 Benchmarks are performed against [HPPC 0.71](https://github.com/carrotsearch/hppc), [Fastutil 7+](http://fastutil.di.unimi.it/), [Koloboke 0.6.8](https://github.com/OpenHFT/Koloboke) , [GS collections 6.2](https://github.com/goldmansachs/gs-collections):
-
-[See results here.] (https://gist.github.com/vsonnier/53b6ba142879f12f6e56)
+[See results for HPPC-RT v0.72 here.] (https://gist.github.com/vsonnier/53b6ba142879f12f6e56)
 

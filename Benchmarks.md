@@ -17,4 +17,4 @@ Benchmarks are performed against:
 
 ==> [See results for HPPC-RT v0.75-SNAPSHOT here.] (https://gist.github.com/vsonnier/53b6ba142879f12f6e56) <==
 
-
+*Note:* There is no code difference by now in code between stable v0.74 and v0.75-SNAPSHOT, so the bench reflects the current performance.
